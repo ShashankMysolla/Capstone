@@ -1,2 +1,5 @@
 # Capstone
 Predicting Hospital Charges Using Diagnosis-Based Modeling
+Estimation of inpatient hospital costs is critical for healthcare policy, Insurance planning, and patient decision-making. Predictive analytics using administrative datasets provides insights into major cost drivers, including length of stay, diagnosis-related groups, insurance providers, and patient demographics. The New York State SPARCS dataset provides a rich, de-identified source of hospital discharge data suitable for developing predictive models. Prior studies have shown a strong correlation between length of stay and total charges incurred during hospitalization
+Models achieved strong predictive performance, with neonatal care (R² = 0.78) and circulatory diseases (R² = 0.72) showing high accuracy, while obstetrics and mental health groups had lower predictability.
+Diagnosis-specific modeling supports healthcare cost transparency and planning, while highlighting the need for richer EHR data to improve predictions in complex conditions.
